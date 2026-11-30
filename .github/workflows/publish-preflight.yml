@@ -1,0 +1,50 @@
+name: publish-preflight
+on:
+  workflow_dispatch:
+    inputs:
+      video_path:
+        description: "path to a sanitized draft video IN THIS REPO (no private media in public repo)"
+        required: true
+      title:
+        description: "candidate video title to lint"
+        required: false
+        default: ""
+      cover_path:
+        description: "optional cover image path in this repo"
+        required: false
+        default: ""
+      min_width:
+        required: false
+        default: "1280"
+      min_height:
+        required: false
+        default: "720"
+      max_duration_s:
+        required: false
+        default: "900"
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: preflight report (report only, no publishing)
+        run: |
+          python3 ci/video_preflight.py \
+            --video "${{ inputs.video_path }}" \
+            --title "${{ inputs.title }}" \
+            ${PF_COVER:+--cover "$PF_COVER"} \
+            --min-width "${{ inputs.min_width }}" --min-height "${{ inputs.min_height }}" \
+            --max-duration-s "${{ inputs.max_duration_s }}" \
+            --out preflight-report.json
+        env:
+          PF_COVER: ${{ inputs.cover_path }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preflight-report
+          path: preflight-report.json
+          retention-days: 14
