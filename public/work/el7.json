@@ -1,0 +1,10 @@
+{
+ "id": "el7",
+ "code": "E8",
+ "name": "قائد الرسائل ثنائية اللغة",
+ "task": "اكتب رسالة أساسية واحدة عن أداة من القائمة بالعربية ثم بالإنجليزية، سطران لكل لغة.",
+ "model": "models/gemini-3.5-flash-lite",
+ "at": "2026-11-30T17:08:34.103544+00:00",
+ "status": "ok",
+ "draft": "أداة harry0703/MoneyPrinterTurbo من رادار GitHub حاصلة على 146773 نجمة.\nهذه الأداة مفيدة جداً للمستخدمين في فئة f52_channels.\nThe tool harry0703/MoneyPrinterTurbo from GitHub radar has 146773 stars.\nThis tool is very useful for users in the f52_channels category.\n\nعيب: الرسالة لا تذكر تفاصيل تقنية حول كيفية عمل الأداة."
+}
