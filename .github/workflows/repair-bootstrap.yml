@@ -69,8 +69,8 @@ jobs:
         run: |
           git config user.name "repair-bot"
           git config user.email "repair-bot@users.noreply.github.com"
-          rm .github/workflows/repair-bootstrap.yml
-          rm -f .github/workflows/.github/workflows/repair-bootstrap.yml
+          git restore -- .github/workflows
+          git clean -fd .github/workflows
           git add .
           git diff --cached --quiet && exit 0
           git commit -m "CI, security and single version source; lab verified locally"
