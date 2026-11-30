@@ -11,9 +11,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: install (MIT: langgraph, langchain-google-genai)
+      - name: "install langgraph and langchain-google-genai (MIT)"
         run: pip install -q langgraph langchain-google-genai
-      - name: run experiment (Gemini Flash-Lite, 6 calls, drafts only)
+      - name: "run experiment, Gemini Flash-Lite, 6 calls, drafts only"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python exp/lg_pair.py
