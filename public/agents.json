@@ -5,61 +5,56 @@
    "id": "lg0",
    "name": "ل1",
    "role": "منسق العمليات اليومية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "lg1",
    "name": "ل2",
    "role": "مدقق الامتثال والحوكمة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "lg2",
    "name": "ل3",
    "role": "رئيس التحقيقات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "lg3",
    "name": "ل4",
    "role": "رئيس الموارد الداخلية والتطوير",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "lg4",
    "name": "ل5",
    "role": "نائب الرئيس",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "lg5",
@@ -70,236 +65,220 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tc0",
    "name": "ت1",
    "role": "وحدة تنسيق المحتوى والإنتاج",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tc1",
    "name": "ت2",
    "role": "وحدة تنسيق النمو والانتشار",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tc2",
    "name": "ت3",
    "role": "وحدة تنسيق الفرص والإيراد",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tc3",
    "name": "ت4",
    "role": "وحدة تنسيق البنية والحوكمة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op0",
    "name": "و0",
    "role": "وحدة العمليات الشخصية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op1",
    "name": "و1",
    "role": "وحدة الاستراتيجية والهوية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op2",
    "name": "و2",
    "role": "وحدة الاستخبارات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op3",
    "name": "و3",
    "role": "مجموعة وحدات: و3-إ (استوديو الإبداع)، و3-ك (الإنتاج الكتابي)، و3-ف (الفيديو والتصميم)",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op4",
    "name": "و3-إ",
    "role": "استوديو الإبداع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op5",
    "name": "و3-ف",
    "role": "استوديو الفيديو والتصميم",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op6",
    "name": "و3-ك",
    "role": "وحدة الإنتاج الكتابي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op7",
    "name": "و4",
    "role": "وحدة النشر والمجتمع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op8",
    "name": "و5",
    "role": "وحدة القياس والتدقيق",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op9",
    "name": "و6",
    "role": "وحدة الموارد والتوظيف",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op10",
    "name": "و7",
    "role": "وحدة الفرص",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op11",
    "name": "و8",
    "role": "وحدة الإيراد والعملاء",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L8: revenue-digest"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op12",
    "name": "و9",
    "role": "وحدة البنية المحلية والأتمتة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op13",
    "name": "و10",
    "role": "وحدة تحديث الدستور",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op14",
    "name": "و11",
    "role": "وحدة التحقيقات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op15",
@@ -310,716 +289,660 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op16",
    "name": "و13",
    "role": "وحدة تطوير الموقع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op17",
    "name": "و14",
    "role": "مسؤول المحتوى العربي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op18",
    "name": "و15",
    "role": "مسؤول المحتوى الدولي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op19",
    "name": "و16",
    "role": "مسؤول LinkedIn",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op20",
    "name": "و17",
    "role": "مسؤول دراسة فيسبوك وX وThreads",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op21",
    "name": "و18",
    "role": "مسؤول الموقع والحضور الرقمي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op22",
    "name": "و19",
    "role": "مسؤول الجودة والإشراف",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op23",
    "name": "و.تج",
    "role": "وحدة تجربة المشاهد والعميل",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm0",
    "name": "ف1",
    "role": "فريق التدقيق اللغوي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm1",
    "name": "ف2",
    "role": "فريق اللغويات المهنية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm2",
    "name": "ف3",
    "role": "فريق المحتوى واللهجات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm3",
    "name": "ف4",
    "role": "فريق تحديد اللهجة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm4",
    "name": "ف5",
    "role": "فريق الهاشتاجات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm5",
    "name": "ف6",
    "role": "فريق جودة التعليق الصوتي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm6",
    "name": "ف7",
    "role": "فريق الخاتمة والدعوة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm7",
    "name": "ف8",
    "role": "فريق القص الاحترافي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm8",
    "name": "ف9",
    "role": "فريق تدقيق القص",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm9",
    "name": "ف10",
    "role": "فريق التحقيقات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm10",
    "name": "ف11",
    "role": "فريق الموارد الداخلية والتطوير",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm11",
    "name": "ف12",
    "role": "مالك مواصفات المنصات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm12",
    "name": "ف13",
    "role": "المراجع المستقل للدفعات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm13",
    "name": "ف14",
    "role": "القارئ العربي الأصلي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm14",
    "name": "ف15",
    "role": "فريق الانتصارات وتطويرها",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm15",
    "name": "ف16",
    "role": "فريق مشتركي يوتيوب",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm16",
    "name": "ف17",
    "role": "فريق إعجابات يوتيوب",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm17",
    "name": "ف18",
    "role": "فريق تعليقات يوتيوب",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm18",
    "name": "ف19",
    "role": "فريق إعجابات تيك توك",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm19",
    "name": "ف20",
    "role": "فريق متابعي تيك توك",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm20",
    "name": "ف21",
    "role": "فريق مشاهدات تيك توك",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm21",
    "name": "ف22",
    "role": "فريق الألف متابع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm22",
    "name": "ف23",
    "role": "فريق استخبارات الترند",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm23",
    "name": "ف24",
    "role": "فريق البحث العميق والتقصي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm24",
    "name": "ف25",
    "role": "فريق العطلات والمواسم",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm25",
    "name": "ف26",
    "role": "فريق صياغة التحديثات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm26",
    "name": "ف27",
    "role": "فريق مطابقة الدستور",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm27",
    "name": "ف28",
    "role": "فريق سجل الإصدارات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm28",
    "name": "ف29",
    "role": "مجلس النواب",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm29",
    "name": "ف30",
    "role": "وحدة جودة يوتيوب",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm30",
    "name": "ف31",
    "role": "وحدة الهوية ومطابقتها",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm31",
    "name": "ف32",
    "role": "فريق تجهيز النشر العربي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm32",
    "name": "ف33",
    "role": "فريق التصميم العربي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm33",
    "name": "ف34",
    "role": "فريق فحص الشروط العربي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm34",
    "name": "ف35",
    "role": "فريق تجهيز النشر الدولي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm35",
    "name": "ف36",
    "role": "فريق التصميم الدولي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm36",
    "name": "ف37",
    "role": "فريق فحص الشروط الدولي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm37",
    "name": "ف38",
    "role": "فريق تجهيز نشر LinkedIn",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm38",
    "name": "ف39",
    "role": "فريق تصميم LinkedIn",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm39",
    "name": "ف40",
    "role": "فريق فحص شروط LinkedIn",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm40",
    "name": "ف41",
    "role": "فريق تجهيز نشر دراسة المنصات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm41",
    "name": "ف42",
    "role": "فريق تصميم دراسة المنصات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm42",
    "name": "ف43",
    "role": "فريق فحص شروط دراسة المنصات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm43",
    "name": "ف44",
    "role": "فريق بناء الموقع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm44",
    "name": "ف45",
    "role": "فريق محتوى وبيانات الموقع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm45",
    "name": "ف46",
    "role": "فريق تصميم الموقع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm46",
    "name": "ف47",
    "role": "فريق النسخ والأرشفة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm47",
    "name": "ف48",
    "role": "فريق الفحص الشامل",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm48",
    "name": "ف49",
    "role": "فريق مراجعة الروابط والبيانات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm49",
    "name": "ف50",
    "role": "فريق المراجعة العربية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm50",
    "name": "ف51",
    "role": "حارس بوابة الموقع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm51",
@@ -1030,8 +953,11 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm52",
@@ -1042,8 +968,11 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm53",
@@ -1054,8 +983,11 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm54",
@@ -1066,8 +998,11 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm55",
@@ -1078,176 +1013,165 @@
    "completedAt": null,
    "task": {
     "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+    "title": "cubicle: gates: results"
+   },
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly0",
    "name": "L0",
    "role": "العمليات الشخصية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly1",
    "name": "L1",
    "role": "الاستراتيجية والهوية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly2",
    "name": "L2",
    "role": "الاستخبارات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly3",
    "name": "L3",
    "role": "الإبداع والإنتاج (L3-C استوديو الإبداع، L3-P الإنتاج الكتابي، L3-D الفيديو والتصميم)",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly4",
    "name": "L4",
    "role": "النشر والمجتمع",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly5",
    "name": "L5",
    "role": "القياس والتدقيق",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly6",
    "name": "L6",
    "role": "الموارد والتوظيف",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly7",
    "name": "L7",
    "role": "الفرص",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly8",
    "name": "L8",
    "role": "الإيراد والعملاء",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L8: revenue-digest"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "ly9",
    "name": "L9",
    "role": "البنية المحلية والأتمتة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el0",
    "name": "E1",
    "role": "حافظ مواقيت الصلاة / Prayer Keeper",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el1",
    "name": "E2",
    "role": "مدير التقويم / Calendar Manager",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el2",
    "name": "E3",
    "role": "فارز الوارد / Inbox Triage",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el3",
    "name": "E4",
    "role": "مسؤول المهام / Tasks Officer",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L0: personal-ops"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el4",
@@ -1257,9 +1181,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el5",
@@ -1269,9 +1196,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el6",
@@ -1281,9 +1211,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el7",
@@ -1293,9 +1226,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L1: strategy-sync"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el8",
@@ -1305,9 +1241,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el9",
@@ -1317,9 +1256,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el10",
@@ -1329,9 +1271,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el11",
@@ -1341,9 +1286,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el12",
@@ -1353,9 +1301,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el13",
@@ -1365,9 +1316,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el14",
@@ -1377,9 +1331,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el15",
@@ -1389,9 +1346,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el16",
@@ -1401,69 +1361,67 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el17",
    "name": "E18",
    "role": "محرر الفيديو / Video Editor",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el18",
    "name": "E19",
    "role": "مصمم الموشن والصوت / Motion & Sound Designer",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el19",
    "name": "E20",
    "role": "فاحص جودة التصميم / Design QA",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L3: creation-tools"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el20",
    "name": "E21",
    "role": "جدولة النشر / Scheduler",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el21",
    "name": "E22",
    "role": "مدير المجتمع / Community Manager",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el22",
@@ -1473,9 +1431,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L4: publish-reach"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el23",
@@ -1485,9 +1446,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el24",
@@ -1497,9 +1461,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el25",
@@ -1509,9 +1476,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el26",
@@ -1521,9 +1491,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L5: audit-quality"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el27",
@@ -1533,9 +1506,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el28",
@@ -1545,21 +1521,23 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el29",
    "name": "E30",
    "role": "مدير التوظيف الداخلي / Hiring Manager (internal)",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el30",
@@ -1569,9 +1547,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el31",
@@ -1581,9 +1562,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el32",
@@ -1593,21 +1577,23 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el33",
    "name": "E34",
    "role": "أخصائي التواصل / Outreach Specialist",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el34",
@@ -1617,33 +1603,34 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el35",
    "name": "E36",
    "role": "مدرب الإنجليزية / English Coach",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el36",
    "name": "E37",
    "role": "منسق التوصيات / Recommendation Coordinator",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el37",
@@ -1653,9 +1640,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el38",
@@ -1665,9 +1655,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el39",
@@ -1677,9 +1670,12 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L7: opportunity-scan"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el40",
@@ -1689,33 +1685,34 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L8: revenue-digest"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el41",
    "name": "E42",
    "role": "مدير التقييمات والنزاعات / Review & Dispute Manager",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L8: revenue-digest"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el42",
    "name": "E43",
    "role": "متتبع العملاء / CRM Tracker",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L8: revenue-digest"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el43",
@@ -1725,45 +1722,45 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "el44",
    "name": "E45",
    "role": "حافظ الاستمرارية / Persistence Keeper",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el45",
    "name": "E46",
    "role": "مشغل النماذج المحلية / Local Model Operator",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el46",
    "name": "E47",
    "role": "مشغل المترجم / Compiler Operator",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el47",
@@ -1773,105 +1770,113 @@
    "since": "2026-11-30",
    "completedAt": null,
    "task": {
-    "id": "WF",
-    "title": "layer-cycle L9: infra-health"
-   }
+    "id": "WORK",
+    "title": "element-work: مسودة Gemini (لم تراجع)"
+   },
+   "ran": true,
+   "produced": true,
+   "accepted": false
   },
   {
    "id": "lg6",
    "name": "ل7",
    "role": "مسئول الموارد والمحفظة: يقود فريق ف57؛ خريطة مصادر الذكاء المجانية، محفظة الـ workflows، ومنع الهدر. قياس يومي: مصادر شغالة/كلها، أعلى نسبة استهلاك حصة (الهدف ≤60%)، أعلام هدر مفتوحة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "tm56",
    "name": "ف57",
    "role": "فريق الموارد الذكية والمحفظة (بقيادة ل7): ينفذ وحدات و20–و22 ويقدّم سطر الموارد في digest 22:30. قياس يومي: عدد الوحدات التي سلّمت قياسها",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op24",
    "name": "و20",
    "role": "وحدة حصص الذكاء الاصطناعي والتوجيه (قائدها E49): جدول الحصص وخطة توجيه المهام. قياس يومي: طلبات كل مصدر مقابل ميزانيته، عدد أخطاء 429",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op25",
    "name": "و21",
    "role": "وحدة محفظة الـ workflows (قائدها E50): كتالوج الـ workflows وحالتها. قياس يومي: تشغيلات ناجحة/فاشلة آخر 24 ساعة، مخطط مقابل شغال",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "op26",
    "name": "و22",
    "role": "وحدة القياس ومنع الهدر (قائدها E51): أعلام الهدر وتقريرها اليومي. قياس يومي: أعلام مفتوحة/مغلقة، تشغيلات بلا فائدة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el48",
    "name": "E49",
    "role": "قائد و20 / Quota Router Lead",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el49",
    "name": "E50",
    "role": "قائد و21 / Portfolio Lead",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   },
   {
    "id": "el50",
    "name": "E51",
    "role": "قائد و22 / Waste Control Lead",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
    "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L6: resources-quota"
-   }
+   "ran": false,
+   "produced": false,
+   "accepted": false
   }
- ]
+ ],
+ "counters": {
+  "generated_at": "2026-11-30T18:53:51.747121+00:00",
+  "window_hours": 26,
+  "ran": 30,
+  "produced": 30,
+  "accepted": 0,
+  "definitions": {
+   "ran": "دورة استدعت النموذج خلال 26 ساعة",
+   "produced": "دورة أنتجت نص مسودة",
+   "accepted": "مخرج اجتاز البوابات ومراجعته المطلوبة موثقة. البوابات إنذار فقط وليست موافقة نشر"
+  },
+  "gate_mode": "warn-only"
+ }
 }

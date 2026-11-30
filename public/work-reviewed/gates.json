@@ -1,5 +1,7 @@
 {
- "generated_at": "2026-11-30T17:39:58.493219+00:00",
+ "status": "DORMANT",
+ "status_note": "خاملة: لا تُحسب في أي عدّاد ولا تظهر في الواجهة حتى موافقة المستخدم",
+ "generated_at": "2026-11-30T17:42:29.342370+00:00",
  "note": "بوابات جودة بقواعد فقط (v6.26): بلا استدعاءات نموذج، مسودات فقط",
  "sets": {
   "work_originals": {
@@ -7,11 +9,11 @@
     "n": 30,
     "passed": 11,
     "pass_pct": 36.7,
-    "needs_human_review": 5,
+    "needs_human_review": 7,
     "by_gate_fail": {
-     "source": 2,
+     "source": 1,
      "task": 1,
-     "spelling": 5,
+     "spelling": 2,
      "dialect": 6,
      "repetition": 13
     }
@@ -56,8 +58,8 @@
       "spelling": [],
       "dialect": [],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)",
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -89,8 +91,8 @@
        "public text without Egyptian markers"
       ],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)",
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
+       "101618 repeated in 5 drafts (cap 4)",
+       "angular/angular repeated in 5 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -108,7 +110,8 @@
        "public text without Egyptian markers"
       ],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)"
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -116,15 +119,21 @@
     {
      "id": "el16",
      "code": "E17",
-     "passed": true,
-     "needs_human_review": false,
+     "passed": false,
+     "needs_human_review": true,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
-      "repetition": [],
-      "human_review": []
+      "repetition": [
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
+      ],
+      "human_review": [
+       "claim word: ممتاز",
+       "claim word: مشهور"
+      ]
      }
     },
     {
@@ -140,7 +149,10 @@
        "public text without Egyptian markers"
       ],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)"
+       "101618 repeated in 5 drafts (cap 4)",
+       "146773 repeated in 12 drafts (cap 4)",
+       "angular/angular repeated in 5 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -152,7 +164,7 @@
      "needs_human_review": false,
      "gates": {
       "source": [
-       "number not in radar: 39268"
+       "number not in radar: 36929.3"
       ],
       "task": [],
       "spelling": [],
@@ -164,16 +176,14 @@
     {
      "id": "el24",
      "code": "E25",
-     "passed": false,
+     "passed": true,
      "needs_human_review": false,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
-      "repetition": [
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
-      ],
+      "repetition": [],
       "human_review": []
      }
     },
@@ -181,31 +191,31 @@
      "id": "el25",
      "code": "E26",
      "passed": false,
-     "needs_human_review": false,
+     "needs_human_review": true,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)"
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
-      "human_review": []
+      "human_review": [
+       "claim word: الأفضل",
+       "claim word: أفضل"
+      ]
      }
     },
     {
      "id": "el26",
      "code": "E27",
-     "passed": false,
+     "passed": true,
      "needs_human_review": true,
      "gates": {
-      "source": [
-       "repo not in radar: وnektos/act"
-      ],
+      "source": [],
       "task": [],
-      "spelling": [
-       "stray latin letters glued to arabic"
-      ],
+      "spelling": [],
       "dialect": [],
       "repetition": [],
       "human_review": [
@@ -221,11 +231,14 @@
      "gates": {
       "source": [],
       "task": [],
-      "spelling": [
-       "stray latin letters glued to arabic"
-      ],
+      "spelling": [],
       "dialect": [],
-      "repetition": [],
+      "repetition": [
+       "101618 repeated in 5 drafts (cap 4)",
+       "146773 repeated in 12 drafts (cap 4)",
+       "angular/angular repeated in 5 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
+      ],
       "human_review": []
      }
     },
@@ -240,8 +253,8 @@
       "spelling": [],
       "dialect": [],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)",
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -280,27 +293,32 @@
      "id": "el32",
      "code": "E33",
      "passed": true,
-     "needs_human_review": false,
+     "needs_human_review": true,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
       "repetition": [],
-      "human_review": []
+      "human_review": [
+       "claim word: أفضل"
+      ]
      }
     },
     {
      "id": "el34",
      "code": "E35",
-     "passed": true,
+     "passed": false,
      "needs_human_review": false,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
-      "repetition": [],
+      "repetition": [
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
+      ],
       "human_review": []
      }
     },
@@ -312,27 +330,25 @@
      "gates": {
       "source": [],
       "task": [],
-      "spelling": [
-       "double spaces"
-      ],
+      "spelling": [],
       "dialect": [
        "public text without Egyptian markers"
       ],
-      "repetition": [
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
-      ],
+      "repetition": [],
       "human_review": []
      }
     },
     {
      "id": "el38",
      "code": "E39",
-     "passed": true,
+     "passed": false,
      "needs_human_review": false,
      "gates": {
       "source": [],
       "task": [],
-      "spelling": [],
+      "spelling": [
+       "wrong word: فبركة"
+      ],
       "dialect": [],
       "repetition": [],
       "human_review": []
@@ -346,12 +362,11 @@
      "gates": {
       "source": [],
       "task": [],
-      "spelling": [],
-      "dialect": [],
-      "repetition": [
-       "146773 repeated in 11 drafts (cap 4)",
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
+      "spelling": [
+       "stray latin letters glued to arabic"
       ],
+      "dialect": [],
+      "repetition": [],
       "human_review": []
      }
     },
@@ -382,7 +397,8 @@
       "spelling": [],
       "dialect": [],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)"
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -404,14 +420,18 @@
     {
      "id": "el47",
      "code": "E48",
-     "passed": true,
+     "passed": false,
      "needs_human_review": true,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
-      "repetition": [],
+      "repetition": [
+       "101618 repeated in 5 drafts (cap 4)",
+       "146773 repeated in 12 drafts (cap 4)",
+       "angular/angular repeated in 5 drafts (cap 4)"
+      ],
       "human_review": [
        "أمن"
       ]
@@ -425,11 +445,9 @@
      "gates": {
       "source": [],
       "task": [
-       "asked 3 items, found 5"
+       "asked 3 items, found 6"
       ],
-      "spelling": [
-       "stray latin letters glued to arabic"
-      ],
+      "spelling": [],
       "dialect": [],
       "repetition": [],
       "human_review": []
@@ -438,18 +456,16 @@
     {
      "id": "el6",
      "code": "E7",
-     "passed": false,
+     "passed": true,
      "needs_human_review": true,
      "gates": {
       "source": [],
       "task": [],
       "spelling": [],
       "dialect": [],
-      "repetition": [
-       "146773 repeated in 11 drafts (cap 4)"
-      ],
+      "repetition": [],
       "human_review": [
-       "لون",
+       "ألوان",
        "خط "
       ]
      }
@@ -467,8 +483,8 @@
        "public text without Egyptian markers"
       ],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)",
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
+       "146773 repeated in 12 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
@@ -476,19 +492,15 @@
     {
      "id": "el8",
      "code": "E9",
-     "passed": false,
-     "needs_human_review": true,
+     "passed": true,
+     "needs_human_review": false,
      "gates": {
       "source": [],
       "task": [],
-      "spelling": [
-       "double spaces"
-      ],
+      "spelling": [],
       "dialect": [],
       "repetition": [],
-      "human_review": [
-       "claim word: ممتاز"
-      ]
+      "human_review": []
      }
     },
     {
@@ -502,8 +514,10 @@
       "spelling": [],
       "dialect": [],
       "repetition": [
-       "146773 repeated in 11 drafts (cap 4)",
-       "harry0703/moneyprinterturbo repeated in 8 drafts (cap 4)"
+       "101618 repeated in 5 drafts (cap 4)",
+       "146773 repeated in 12 drafts (cap 4)",
+       "angular/angular repeated in 5 drafts (cap 4)",
+       "harry0703/moneyprinterturbo repeated in 11 drafts (cap 4)"
       ],
       "human_review": []
      }
