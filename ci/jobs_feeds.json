@@ -13,12 +13,16 @@
     "penetration", "pentest", "offensive security", "red team",
     "grc", "governance risk", "it audit", "it auditor", "compliance",
     "vulnerability", "appsec", "application security", "iso 27001", "risk management",
+    "soc analyst", "soc engineer", "security operations", "incident response",
     "امن سيبراني", "أمن سيبراني", "امن المعلومات", "أمن المعلومات"
   ],
   "exclude_keywords": [
     "trainer", "instructor", "training specialist", "مدرب", "تدريب مهني",
-    "soc analyst", "soc l1", "soc tier", "security operations center analyst",
     "sales engineer", "account manager", "marketing"
+  ],
+  "rank_down_keywords": [
+    "soc analyst", "soc l1", "soc tier", "security operations center",
+    "soc -", "(soc)"
   ],
   "location_priorities": {
     "gulf": ["uae", "united arab emirates", "dubai", "abu dhabi", "ابوظبي", "دبي",
