@@ -1,17 +1,81 @@
 {
- "generated_at": "2026-11-30T22:33:44.201842+00:00",
+ "generated_at": "2026-11-30T23:23:09.919124+00:00",
  "counts": {
   "fetched": 515,
   "deduped": 512,
-  "kept": 17,
+  "kept": 20,
   "stale": 0,
   "dropped": {
-   "no_match": 434,
-   "excluded": 61
+   "no_match": 430,
+   "excluded": 62
   }
  },
  "feed_errors": {},
  "jobs": [
+  {
+   "title": "Governance, Risk & Compliance - Consultant/Senior Consultant",
+   "company": "Baringa",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/governance-risk-compliance-consultant-senior-consultant-london-262451",
+   "location": "London",
+   "date_posted": "2026-11-30T21:55:19+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Governance",
+    "Risk and Compliance"
+   ],
+   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/governance-risk-compliance-consultant-senior-consultant-london-262451",
+   "location_class": "english_abroad",
+   "rank_down": false,
+   "stale": false
+  },
+  {
+   "title": "Economic Crime Consultant / Senior Consultant",
+   "company": "Baringa",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/economic-crime-consultant-senior-consultant-london-2582",
+   "location": "London",
+   "date_posted": "2026-11-30T21:55:19+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Governance",
+    "Risk and Compliance"
+   ],
+   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/economic-crime-consultant-senior-consultant-london-2582",
+   "location_class": "english_abroad",
+   "rank_down": false,
+   "stale": false
+  },
+  {
+   "title": "Director, Financial Services - Governance, Risk & Compliance",
+   "company": "Baringa",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/director-financial-services-governance-risk-compliance-london-360681",
+   "location": "London",
+   "date_posted": "2026-11-30T21:55:19+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Governance",
+    "Risk and Compliance"
+   ],
+   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/director-financial-services-governance-risk-compliance-london-360681",
+   "location_class": "english_abroad",
+   "rank_down": false,
+   "stale": false
+  },
+  {
+   "title": "Director, Financial Services - Economic Crime",
+   "company": "Baringa",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/director-financial-services-economic-crime-london-5710",
+   "location": "London",
+   "date_posted": "2026-11-30T21:55:19+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Governance",
+    "Risk and Compliance"
+   ],
+   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/director-financial-services-economic-crime-london-5710",
+   "location_class": "english_abroad",
+   "rank_down": false,
+   "stale": false
+  },
   {
    "title": "Strategy and Operations Manager",
    "company": "Aspora",
@@ -183,21 +247,6 @@
    "stale": false
   },
   {
-   "title": "Senior Security & Compliance Engineer",
-   "company": "Xyz Reality",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-security-compliance-engineer-london-145095",
-   "location": "London Office",
-   "date_posted": "2026-11-30T06:40:11+00:00",
-   "source": "arbeitnow",
-   "tags": [
-    "Platform"
-   ],
-   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-security-compliance-engineer-london-145095",
-   "location_class": "english_abroad",
-   "rank_down": false,
-   "stale": false
-  },
-  {
    "title": "Zscaler: Insider Risk Security Engineer",
    "company": "",
    "url": "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer",
@@ -255,8 +304,11 @@
  "shortlist_urls": [
   "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
   "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/senior-privacy-manager-governance-legal-all-genders-berlin-446163",
+  "https://www.arbeitnow.co.uk/jobs/companies/baringa/governance-risk-compliance-consultant-senior-consultant-london-262451",
+  "https://www.arbeitnow.co.uk/jobs/companies/baringa/economic-crime-consultant-senior-consultant-london-2582",
+  "https://www.arbeitnow.co.uk/jobs/companies/baringa/director-financial-services-governance-risk-compliance-london-360681",
+  "https://www.arbeitnow.co.uk/jobs/companies/baringa/director-financial-services-economic-crime-london-5710",
   "https://www.arbeitnow.co.uk/jobs/companies/aspora/strategy-and-operations-manager-london-196807",
-  "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-security-compliance-engineer-london-145095",
   "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response",
   "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
   "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
