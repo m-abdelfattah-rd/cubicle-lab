@@ -10,7 +10,7 @@ same = ev is None
 if same: ev = gen
 files = ["PROTOCOL.md", "common.py", "elements.py", "make_split.py", "split.json", "gen.py", "make_controls.py", "make_blind.py", "score_rules.py", "arms.py", "eval_model.py", "freeze.py"]
 def git(f):
-    try: return subprocess.check_output(["git", "log", "-1", "--format=%H", "--", "eval/" + f], text=True).strip()
+    try: return subprocess.check_output(["git", "log", "-1", "--format=%H", "--", f], text=True).strip()
     except Exception: return ""
 fz = {"frozen_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "protocol_version": "v1", "seed": 20261130,
       "generator_model": gen, "generator_temperature": 0.2, "evaluator_model": ev, "evaluator_same_family": same,
