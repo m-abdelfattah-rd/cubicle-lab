@@ -107,4 +107,4 @@ jobs:
           git config user.name "layer-cycle-bot"
           git config user.email "layer-cycle-bot@users.noreply.github.com"
           git add public/cycles.json
-          git diff --cached --quiet && echo "no change" || (git commit -m "layer-cycle: results" && git pull --rebase -q && git push && gh workflow run office-feed.yml)
+          git diff --cached --quiet && echo "no change" || (git commit -m "layer-cycle: results" && (for i in 1 2 3; do git pull --rebase -X theirs -q && git push && break; git rebase --abort 2>/dev/null; sleep $((i*5)); done) && gh workflow run office-feed.yml)
