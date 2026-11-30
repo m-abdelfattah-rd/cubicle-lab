@@ -65,13 +65,9 @@
    "id": "lg5",
    "name": "ل6",
    "role": "مسئول البحث والتطوير الرئاسي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "tc0",
@@ -305,13 +301,9 @@
    "id": "op15",
    "name": "و12",
    "role": "وحدة البحث والتطوير الرئاسية",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "op16",
@@ -1025,61 +1017,41 @@
    "id": "tm51",
    "name": "ف52",
    "role": "فريق بحث أدوات القنوات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "tm52",
    "name": "ف53",
    "role": "فريق بحث أدوات العمل الحر",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "tm53",
    "name": "ف54",
    "role": "فريق بحث أدوات التقديم الوظيفي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "tm54",
    "name": "ف55",
    "role": "فريق قياس الأداء والاحتياجات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "tm55",
    "name": "ف56",
    "role": "فريق تطوير النسخ المخصصة",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "AUTO",
-    "title": "cubicle: layers-ops: refresh health.json"
-   }
+   "completedAt": null
   },
   {
    "id": "ly0",
