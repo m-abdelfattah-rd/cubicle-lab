@@ -50,5 +50,13 @@ Gold = human label on the human sample plus the known truth of planted controls.
 ## 9. Budget (Gemini free, Flash-Lite generator 15 RPM / 500 RPD, 6 s spacing)
 Generation 90, rewrite arms about 2 x 20 x 2 = 80 to 100, repeats about 20, evaluator at most 10 per day. Estimated total about 200 to 220; today's use is about 270, so the work is split across today and tomorrow to stay under 500 per day. Stop if 429s persist. Cost: zero.
 
+## 9b. Stated limitations and deviations recorded before any run
+1. Evaluator model: eval/freeze.py picks a non-generator family model (gemma-*) if the key can call one. If none exists the evaluator is the same family as the generator (Flash-Lite) and every model-evaluator result carries the label "same-family evaluator". freeze.json records which case applied.
+2. Dev/test contamination: while building gates v2 (7:29 PM) the R&D officer read the drafts of el10, el27, el38. el27 and el38 are in dev (no issue). el10 is in the test split, so el10 is excluded from every gate-vs-gold claim (test n = 19 for that part) and is still used for rewrite-arm comparisons. The split is not changed (seed fixed before this note).
+3. "Known-good" controls are unedited drafts that must be confirmed good by the drafts officer before the control set is used; any not confirmed is dropped and the count is reported.
+4. The key file for controls (eval/key.json) sits in the same public repo: it is "sealed" only by convention (no arm, scorer or evaluator reads it). Any reader of the repo can open it; this is a limit on blindness for the human reviewers only if they open it.
+5. Arm A's own verify step and the independent rules scorer both check number and name provenance; their overlap is stated. The model evaluator and the human sample cover what rules cannot.
+6. The independent scorer (score_rules.py) uses provenance of numbers against radar.json + the input draft + derived statistics; a computed average over only the 16 listed repos is flagged as unsupported. This over-flags el23-type statistics tasks and is reported as such.
+
 ## 10. Outputs and reporting
-eval/ holds: PROTOCOL.md, freeze.json, split.json, inputs.json, outputs/, scores/, human/, report.md. Report order: failures first, then n, CIs, deviations from this protocol, then what is not established. No transfer to main until Mohammad accepts the report.
+eval/ holds: PROTOCOL.md, elements.py, common.py, make_split.py, split.json, gen.py, make_controls.py, make_blind.py, score_rules.py, arms.py, eval_model.py, freeze.py, freeze.json, split.json, inputs.json, outputs/, scores/, human/, report.md. Report order: failures first, then n, CIs, deviations from this protocol, then what is not established. No transfer to main until Mohammad accepts the report.
