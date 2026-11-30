@@ -29,13 +29,9 @@
    "id": "lg2",
    "name": "ل3",
    "role": "رئيس التحقيقات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "lg3",
@@ -145,13 +141,9 @@
    "id": "op2",
    "name": "و2",
    "role": "وحدة الاستخبارات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "op3",
@@ -289,13 +281,9 @@
    "id": "op14",
    "name": "و11",
    "role": "وحدة التحقيقات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "op15",
@@ -513,13 +501,9 @@
    "id": "tm9",
    "name": "ف10",
    "role": "فريق التحقيقات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "tm10",
@@ -669,37 +653,25 @@
    "id": "tm22",
    "name": "ف23",
    "role": "فريق استخبارات الترند",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "tm23",
    "name": "ف24",
    "role": "فريق البحث العميق والتقصي",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "tm24",
    "name": "ف25",
    "role": "فريق العطلات والمواسم",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "tm25",
@@ -1081,13 +1053,9 @@
    "id": "ly2",
    "name": "L2",
    "role": "الاستخبارات",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "ly3",
@@ -1273,61 +1241,41 @@
    "id": "el8",
    "name": "E9",
    "role": "كشاف الترند / Trend Scout",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "el9",
    "name": "E10",
    "role": "محلل المنافسين / Competitor Analyst",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "el10",
    "name": "E11",
    "role": "أخصائي المنصات / Platform Specialist",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "el11",
    "name": "E12",
    "role": "باحث الكلمات المفتاحية / SEO & Keyword Researcher",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "el12",
    "name": "E13",
    "role": "محلل مقارنة البائعين / Seller Benchmark Analyst",
-   "status": "running",
+   "status": "paused",
    "since": "2026-11-30",
-   "completedAt": null,
-   "task": {
-    "id": "WF",
-    "title": "layer-cycle L2: intel-radar"
-   }
+   "completedAt": null
   },
   {
    "id": "el13",
