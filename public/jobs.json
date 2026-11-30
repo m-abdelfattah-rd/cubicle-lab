@@ -1,0 +1,257 @@
+{
+ "generated_at": "2026-11-30T22:28:52.666645+00:00",
+ "counts": {
+  "fetched": 515,
+  "deduped": 512,
+  "kept": 17,
+  "stale": 0,
+  "dropped": {
+   "no_match": 434,
+   "excluded": 61
+  }
+ },
+ "feed_errors": {},
+ "jobs": [
+  {
+   "title": "Strategy and Operations Manager",
+   "company": "Aspora",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/aspora/strategy-and-operations-manager-london-196807",
+   "location": "London",
+   "date_posted": "2026-11-30T18:40:17+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Compliance"
+   ],
+   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/aspora/strategy-and-operations-manager-london-196807",
+   "location_class": "english_abroad",
+   "stale": false
+  },
+  {
+   "title": "Maven Clinic: Staff Security Engineer, Detection & Response",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T18:33:26+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "OKX: Senior Compliance Manager, Tokenized Securities Venue (Americas)",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T18:33:00+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "Affirm: Financial Model Risk Management Lead",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T18:31:57+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "Dropbox: Security Engineer, Offensive Security",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T18:31:38+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "Dropbox: Security Engineer, Offensive Security",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T18:31:33+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "Coinbase: Internal Audit Senior Associate, Operations & Compliance",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T18:30:59+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "IT Security Engineer (all genders)",
+   "company": "getolo GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
+   "location": "Berlin",
+   "date_posted": "2026-11-30T17:30:59+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "IT Security"
+   ],
+   "canonical_url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
+   "location_class": "germany",
+   "stale": false
+  },
+  {
+   "title": "(Senior) Privacy Manager - Governance & Legal (all genders)",
+   "company": "getolo GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/senior-privacy-manager-governance-legal-all-genders-berlin-446163",
+   "location": "Berlin",
+   "date_posted": "2026-11-30T17:30:58+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Compliance",
+    "Security"
+   ],
+   "canonical_url": "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/senior-privacy-manager-governance-legal-all-genders-berlin-446163",
+   "location_class": "germany",
+   "stale": false
+  },
+  {
+   "title": "Cloud Security Engineer (m/f/d) (2)",
+   "company": "Quantum-Systems GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/cloud-security-engineer-2-gilching-119195",
+   "location": "Gilching",
+   "date_posted": "2026-11-30T16:20:12+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Internet and software",
+    "professional"
+   ],
+   "canonical_url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/cloud-security-engineer-2-gilching-119195",
+   "location_class": "other",
+   "stale": false
+  },
+  {
+   "title": "Senior IT Infrastructure & Security Engineer",
+   "company": "Coopers Group AG",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-it-infrastructure-security-engineer-zurich-391924",
+   "location": "Zürich",
+   "date_posted": "2026-11-30T13:31:19+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "System and Network Administration"
+   ],
+   "canonical_url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-it-infrastructure-security-engineer-zurich-391924",
+   "location_class": "other",
+   "stale": false
+  },
+  {
+   "title": "Security Engineer",
+   "company": "ITQ",
+   "url": "https://www.arbeitnow.nl/jobs/companies/itq/security-engineer-amersfoort-132518",
+   "location": "Amersfoort, Utrecht, Netherlands",
+   "date_posted": "2026-11-30T12:51:28+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "NL - ITQ MSP"
+   ],
+   "canonical_url": "https://www.arbeitnow.nl/jobs/companies/itq/security-engineer-amersfoort-132518",
+   "location_class": "other",
+   "stale": false
+  },
+  {
+   "title": "Senior Security & Compliance Engineer",
+   "company": "Xyz Reality",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-security-compliance-engineer-london-145095",
+   "location": "London Office",
+   "date_posted": "2026-11-30T06:40:11+00:00",
+   "source": "arbeitnow",
+   "tags": [
+    "Platform"
+   ],
+   "canonical_url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-security-compliance-engineer-london-145095",
+   "location_class": "english_abroad",
+   "stale": false
+  },
+  {
+   "title": "Zscaler: Insider Risk Security Engineer",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-30T06:02:34+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "OKX: Senior Compliance Manager, Derivatives Trade Reporting",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-29T18:31:55+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "OKX: Senior Compliance Analyst",
+   "company": "",
+   "url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
+   "location": "Anywhere in the World",
+   "date_posted": "2026-11-29T18:31:47+00:00",
+   "source": "weworkremotely",
+   "tags": [],
+   "canonical_url": "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
+   "location_class": "remote",
+   "stale": false
+  },
+  {
+   "title": "Staff Compliance Engineer",
+   "company": "LiveKit",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
+   "location": "US Only",
+   "date_posted": "2026-11-26T11:00:14+00:00",
+   "source": "remoteok",
+   "tags": [
+    "customer support"
+   ],
+   "canonical_url": "https://remoteok.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
+   "location_class": "other",
+   "stale": false
+  }
+ ],
+ "shortlist_urls": [
+  "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/senior-privacy-manager-governance-legal-all-genders-berlin-446163",
+  "https://www.arbeitnow.com/jobs/companies/getolo-gmbh/it-security-engineer-all-genders-berlin-115876",
+  "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-security-compliance-engineer-london-145095",
+  "https://www.arbeitnow.co.uk/jobs/companies/aspora/strategy-and-operations-manager-london-196807",
+  "https://weworkremotely.com/remote-jobs/okx-senior-compliance-analyst",
+  "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-derivatives-trade-reporting",
+  "https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer",
+  "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+  "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security",
+  "https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1",
+  "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
+  "https://weworkremotely.com/remote-jobs/okx-senior-compliance-manager-tokenized-securities-venue-americas",
+  "https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response",
+  "https://remoteok.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
+  "https://www.arbeitnow.nl/jobs/companies/itq/security-engineer-amersfoort-132518",
+  "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-it-infrastructure-security-engineer-zurich-391924",
+  "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/cloud-security-engineer-2-gilching-119195"
+ ]
+}
