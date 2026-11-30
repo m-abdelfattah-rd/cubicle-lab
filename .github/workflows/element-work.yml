@@ -1,7 +1,5 @@
 name: element-work
 on:
-  schedule:
-    - cron: "40 19 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -103,7 +101,7 @@ jobs:
           json.dump({"generated_at": now.isoformat(), "model": model, "note": "مسودات آلية من Gemini لم تُراجع، لا إرسال ولا نشر", "calls": calls, "prompt_tokens": ptok, "output_tokens": otok, "elements": done}, open("public/work/index.json", "w"), ensure_ascii=False, indent=1)
           print(status, model, calls, ptok, otok)
           PY
-      - name: quality gates v6.26, rules only, no model calls
+      - name: quality gates constitution version.json, rules only, no model calls
         run: python3 exp/gates.py
       - name: commit
         run: |
