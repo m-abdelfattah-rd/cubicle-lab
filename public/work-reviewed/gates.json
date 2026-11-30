@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:24:12.119593+00:00",
+ "generated_at": "2026-11-30T23:22:20.177892+00:00",
  "note": "بوابات جودة بقواعد فقط (v6.26): بلا استدعاءات نموذج، مسودات فقط",
  "sets": {
   "work_originals": {
@@ -343,8 +343,8 @@
      "needs_human_review": false,
      "gates": {
       "source": [
-       "repo not in radar: is-a-good-dev/register.",
-       "repo not in radar: وGsync/jobsync."
+       "repo not in radar: وGsync/jobsync.",
+       "repo not in radar: is-a-good-dev/register."
       ],
       "task": [],
       "spelling": [],
