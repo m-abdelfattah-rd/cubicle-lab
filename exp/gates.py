@@ -16,13 +16,23 @@ AR_DIG = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 PUBLIC = {"E5", "E8", "E15", "E16", "E17", "E22", "E23", "E38"}       # public-facing roles: Egyptian dialect expected
 EGY = ["مش", "دي", "ده", "دا", "بتاع", "عشان", "كده", "إزاي", "ازاي", "فيه", "بيبدأ", "بتعمل", "اللي", "لسه", "خلي", "وفر"]
 BAD_WORDS = ["فبركة"]
+CLAIM_WORDS = ["ممتاز", "مشهور", "يتصدر", "الأفضل", "الأشهر", "الأقوى", "الأسرع", "رائد", "الأنسب", "أفضل"]
 HUMAN_WORDS = ["تسويق", "أمن", "ترخيص", "لون", "ألوان", "خط ", "ذوق", "معرفة عامة", "قرار", "____", "[   ]"]
 
 def words(t): return re.findall(r"[\w\u0600-\u06FF'-]+", t)
 
-def gate_source(t):
-    issues = []
+def strip_noise(t, task=""):
+    # ignore list numbering (1. 2.), identifiers with digits (f52_channels, el10) and numbers quoted in the task itself
     tt = t.translate(AR_DIG)
+    tt = re.sub(r"(?m)^\s*\d+\s*[.)\-]\s+", "", tt)
+    tt = re.sub(r"[A-Za-z_]+\d+[A-Za-z_\d]*|\d+[A-Za-z_]+[\w]*", " ", tt)
+    for n in set(re.findall(r"\d[\d,.]*\d|\d", (task or "").translate(AR_DIG))):
+        tt = re.sub(r"(?<![\d.,])" + re.escape(n) + r"(?![\d])", " ", tt)
+    return tt
+
+def gate_source(t, task=""):
+    issues = []
+    tt = strip_noise(t, task)
     for m in set(re.findall(r"[\w.-]+/[\w.-]+", tt)):
         if m.startswith(".") or ("." in m and not re.search(r"[A-Za-z]", m.split("/")[0])): continue
         if m.lower() not in REPOS and re.search(r"[A-Za-z]", m) and len(m) > 5:
@@ -39,7 +49,7 @@ def gate_source(t):
 
 def gate_task(t, task):
     issues = []
-    tt = t.translate(AR_DIG)
+    tt = strip_noise(t, "")
     if re.search(r"(بلا|بدون|دون ذكر) (أي )?(أرقام|ارقام)", task or "") and re.search(r"\d", tt):
         issues.append("numbers present but task forbids numbers")
     m = re.search(r"(\d+) كلمة كحد أقصى", task or "")
@@ -48,7 +58,7 @@ def gate_task(t, task):
     m = re.search(r"(?:اقترح|اكتب|اذكر|ضع|حدّد|حدد) (\d+) ", task or "")
     if m:
         n = int(m.group(1)); items = [l for l in t.split("\n") if re.match(r"\s*(\d+[.)]|[-•*])", l)]
-        if items and len(items) < n:
+        if items and len(items) != n:
             issues.append("asked %d items, found %d" % (n, len(items)))
     if not t.strip(): issues.append("empty")
     return issues
@@ -73,19 +83,26 @@ def gate_dialect(t, code):
 def sents(t): return [re.sub(r"\W+", " ", s).strip() for s in re.split(r"[.\n!؟?]", t) if len(s.split()) >= 5]
 
 def human(t, other_fail):
-    hits = [w for w in HUMAN_WORDS if w in t]
+    hits = [w for w in HUMAN_WORDS if w in t] + ["claim word: " + w for w in CLAIM_WORDS if w in t]
     return hits
 
+REP_CAP = 4
+def ents(t):
+    tt = t.translate(AR_DIG)
+    out = {m.lower() for m in re.findall(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", tt) if len(m) > 5}
+    out |= {m for m in re.findall(r"\b\d{4,}\b", tt)}
+    return out
+
 def run(items):
-    # items: list of dict(id, code, task, text)
-    cnt = collections.Counter(); owners = collections.defaultdict(set)
+    # items: list of dict(id, code, task, text). Repetition = same repo name or big number in more than REP_CAP drafts.
+    owners = collections.defaultdict(set)
     for it in items:
-        for s in set(sents(it["text"])): cnt[s] += 1; owners[s].add(it["id"])
+        for e in ents(it["text"]): owners[e].add(it["id"])
     res = []
     for it in items:
         t = it["text"]
-        g = {"source": gate_source(t), "task": gate_task(t, it.get("task", "")), "spelling": gate_spell(t), "dialect": gate_dialect(t, it["code"])}
-        g["repetition"] = ["sentence repeated in %d drafts" % len(owners[s]) for s in set(sents(t)) if len(owners[s]) >= 3]
+        g = {"source": gate_source(t, it.get("task", "")), "task": gate_task(t, it.get("task", "")), "spelling": gate_spell(t), "dialect": gate_dialect(t, it["code"])}
+        g["repetition"] = ["%s repeated in %d drafts (cap %d)" % (e, len(owners[e]), REP_CAP) for e in sorted(ents(t)) if len(owners[e]) > REP_CAP]
         h = human(t, g)
         g["human_review"] = h
         passed = all(not g[k] for k in ("source", "task", "spelling", "dialect", "repetition"))
