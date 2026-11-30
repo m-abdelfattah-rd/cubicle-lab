@@ -121,6 +121,7 @@ def run(cfg_path, out_path, check_links=False, max_link_checks=40, verbose=True)
     cfg = json.load(open(cfg_path, encoding="utf-8"))
     inc = cfg.get("include_keywords", [])
     exc = cfg.get("exclude_keywords", [])
+    rdn = cfg.get("rank_down_keywords", [])
     prio = cfg.get("location_priorities", {})
     stale_days = int(cfg.get("staleness_days", 30))
     items, errors = [], {}
@@ -155,6 +156,7 @@ def run(cfg_path, out_path, check_links=False, max_link_checks=40, verbose=True)
             dropped["no_match"] += 1
             continue
         it["location_class"] = location_class(it["location"], prio)
+        it["rank_down"] = bool(rdn and matches_any(blob, rdn))
         kept.append(it)
     # staleness
     cutoff = datetime.now(timezone.utc) - timedelta(days=stale_days)
@@ -184,9 +186,12 @@ def run(cfg_path, out_path, check_links=False, max_link_checks=40, verbose=True)
                 it["link_status"] = s
                 it["closed_link"] = s in (404, 410)
     prio_order = {"gulf": 0, "germany": 1, "english_abroad": 2, "remote": 3, "egypt": 4, "other": 5}
-    shortlist = sorted((i for i in kept if not i["stale"]),
-                       key=lambda x: (prio_order.get(x.get("location_class"), 5),
-                                      x["date_posted"] or ""), reverse=False)
+    # newest first within each group; rank_down roles (e.g. SOC: user has no SOC
+    # experience, prefers offensive/GRC) sink below other roles in the same feed
+    fresh = sorted((i for i in kept if not i["stale"]),
+                   key=lambda x: x["date_posted"] or "", reverse=True)
+    shortlist = sorted(fresh, key=lambda x: (1 if x.get("rank_down") else 0,
+                                             prio_order.get(x.get("location_class"), 5)))
     out = {"generated_at": datetime.now(timezone.utc).isoformat(),
            "counts": {"fetched": len(items), "deduped": len(deduped), "kept": len(kept),
                       "stale": stale, "dropped": dropped},
