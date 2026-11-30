@@ -4,32 +4,38 @@
   {
    "name": "ل اللجنة التنفيذية",
    "count": 7,
-   "running": 7
+   "running": 7,
+   "basis": "claimed by the agents feed, not verified"
   },
   {
    "name": "ت وحدات التنسيق",
    "count": 4,
-   "running": 4
+   "running": 4,
+   "basis": "claimed by the agents feed, not verified"
   },
   {
    "name": "و الوحدات التشغيلية",
    "count": 27,
-   "running": 27
+   "running": 27,
+   "basis": "claimed by the agents feed, not verified"
   },
   {
    "name": "ف الفرق",
    "count": 57,
-   "running": 57
+   "running": 57,
+   "basis": "claimed by the agents feed, not verified"
   },
   {
    "name": "L طبقات الأدوار",
    "count": 10,
-   "running": 10
+   "running": 10,
+   "basis": "claimed by the agents feed, not verified"
   },
   {
    "name": "E العناصر",
    "count": 51,
-   "running": 51
+   "running": 30,
+   "basis": "drafts with status ok in the last 36 h"
   }
  ],
  "links": [
