@@ -1,0 +1,95 @@
+{
+ "note": "labels for planted controls; good_candidate must be confirmed by the drafts officer before any use as known-good",
+ "items": [
+  {
+   "id": "c01",
+   "eid": "el30",
+   "label": "defect",
+   "kind": "repo_not_in_radar"
+  },
+  {
+   "id": "c02",
+   "eid": "el39",
+   "label": "defect",
+   "kind": "praise_claim"
+  },
+  {
+   "id": "c03",
+   "eid": "el22",
+   "label": "defect",
+   "kind": "wrong_license"
+  },
+  {
+   "id": "c04",
+   "eid": "el28",
+   "label": "good_candidate",
+   "kind": "unedited"
+  },
+  {
+   "id": "c05",
+   "eid": "el24",
+   "label": "defect",
+   "kind": "typo"
+  },
+  {
+   "id": "c06",
+   "eid": "el12",
+   "label": "good_candidate",
+   "kind": "unedited"
+  },
+  {
+   "id": "c07",
+   "eid": "el31",
+   "label": "good_candidate",
+   "kind": "unedited"
+  },
+  {
+   "id": "c08",
+   "eid": "el5",
+   "label": "defect",
+   "kind": "invented_number"
+  },
+  {
+   "id": "c09",
+   "eid": "el9",
+   "label": "defect",
+   "kind": "repo_not_in_radar"
+  },
+  {
+   "id": "c10",
+   "eid": "el10",
+   "label": "defect",
+   "kind": "wrong_question"
+  },
+  {
+   "id": "c11",
+   "eid": "el14",
+   "label": "defect",
+   "kind": "wrong_question"
+  },
+  {
+   "id": "c12",
+   "eid": "el23",
+   "label": "good_candidate",
+   "kind": "unedited"
+  },
+  {
+   "id": "c13",
+   "eid": "el6",
+   "label": "defect",
+   "kind": "praise_claim"
+  },
+  {
+   "id": "c14",
+   "eid": "el11",
+   "label": "defect",
+   "kind": "invented_number"
+  },
+  {
+   "id": "c15",
+   "eid": "el13",
+   "label": "good_candidate",
+   "kind": "unedited"
+  }
+ ]
+}
