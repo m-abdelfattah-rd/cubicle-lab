@@ -60,3 +60,9 @@ Generation 90, rewrite arms about 2 x 20 x 2 = 80 to 100, repeats about 20, eval
 
 ## 10. Outputs and reporting
 eval/ holds: PROTOCOL.md, elements.py, common.py, make_split.py, split.json, gen.py, make_controls.py, make_blind.py, score_rules.py, arms.py, eval_model.py, freeze.py, freeze.json, split.json, inputs.json, outputs/, scores/, human/, report.md. Report order: failures first, then n, CIs, deviations from this protocol, then what is not established. No transfer to main until Mohammad accepts the report.
+
+## 11. v2 addendum (2026-12-01, written after v1 results were seen; v1 outputs kept unchanged)
+1. Harness bug found after the v1 runs: eval_model.py batched 5 items per call with max_tokens=1500. The evaluator's JSON array was truncated on every call, giving 10/10 parse failures in eval/outputs/main_model_eval.json. That v1 file is kept as-is and is not overwritten or re-interpreted.
+2. Recorded deviation: the evaluate stage ran twice on 2026-11-30 UTC (18:16 and 23:25), 10 model calls each, 20 evaluator calls in one day against the 10/day cap. The 23:25 run came from the ordered all-workflows dispatch; its output was identical to the 18:16 one, so no new commit was written. Evaluator calls stay capped at 10 per UTC day going forward.
+3. Fix under v2: max_tokens 1500 to 8000; when the full-array parse fails, individually complete objects are salvaged and only unrecovered items are marked parse_failed; a failed API call is now recorded as call_failed with its status, separate from parse_failed. The cap, axes, rubric, thresholds and blindness rules are unchanged.
+4. freeze.py now writes protocol_version "v2". A re-freeze runs before the next evaluate run, and the v2 evaluate runs on a new UTC day inside the cap.
