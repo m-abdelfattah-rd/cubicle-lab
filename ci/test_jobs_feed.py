@@ -31,8 +31,9 @@ REMOTIVE_FIXTURE = {"jobs": [
 def cfg(tmp):
     c = {"staleness_days": 30,
          "feeds": [{"name": "fixture", "format": "rss", "url": "file://fixture"}],
-         "include_keywords": ["grc", "security", "pentest", "offensive", "penetration"],
-         "exclude_keywords": ["trainer", "instructor", "soc analyst"],
+         "include_keywords": ["grc", "security", "pentest", "offensive", "penetration", "soc analyst"],
+         "exclude_keywords": ["trainer", "instructor"],
+         "rank_down_keywords": ["soc analyst"],
          "location_priorities": {
              "gulf": ["saudi", "riyadh", "uae", "dubai"],
              "germany": ["germany", "berlin"],
@@ -84,17 +85,25 @@ class TestPipeline(unittest.TestCase):
             # 6 fetched, 1 dup dropped, trainer+SOC excluded, barista no-match
             self.assertEqual(d["counts"]["fetched"], 6)
             self.assertEqual(d["counts"]["deduped"], 5)
-            self.assertEqual(d["counts"]["dropped"]["excluded"], 2)  # SOC + trainer
+            self.assertEqual(d["counts"]["dropped"]["excluded"], 1)  # trainer only
             self.assertEqual(d["counts"]["dropped"]["no_match"], 1)  # barista
-            self.assertEqual(d["counts"]["kept"], 2)
+            self.assertEqual(d["counts"]["kept"], 3)
             jobs = {x["title"]: x for x in d["jobs"]}
             self.assertIn("GRC Analyst - Gulf", jobs)
             self.assertIn("Old Pentest Role", jobs)
+            # SOC kept (preference = rank down, not ban)
+            self.assertIn("SOC Analyst L1", jobs)
+            self.assertTrue(jobs["SOC Analyst L1"]["rank_down"])
+            self.assertFalse(jobs["GRC Analyst - Gulf"]["rank_down"])
             self.assertEqual(jobs["GRC Analyst - Gulf"]["location_class"], "gulf")
             self.assertTrue(jobs["Old Pentest Role"]["stale"])
             self.assertFalse(jobs["GRC Analyst - Gulf"]["stale"])
             # dedup keeps tracking-stripped canonical url
             self.assertNotIn("utm_source", jobs["GRC Analyst - Gulf"]["canonical_url"])
+            # shortlist: GRC (gulf) before SOC (rank_down), stale pentest excluded
+            self.assertEqual(d["shortlist_urls"],
+                             [jobs["GRC Analyst - Gulf"]["canonical_url"],
+                              jobs["SOC Analyst L1"]["canonical_url"]])
 
 
 if __name__ == "__main__":
