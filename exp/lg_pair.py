@@ -23,7 +23,10 @@ def ask(p):
     calls["n"] += 1
     um = getattr(r, "usage_metadata", None) or {}
     calls["in"] += um.get("input_tokens", 0); calls["out"] += um.get("output_tokens", 0)
-    return r.content if isinstance(r.content, str) else str(r.content)
+    c = r.content
+    if isinstance(c, list):
+        return "".join(p.get("text", "") if isinstance(p, dict) else str(p) for p in c)
+    return c
 
 class S(TypedDict):
     topic: str
