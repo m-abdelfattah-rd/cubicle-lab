@@ -12,8 +12,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: "install crewai (MIT)"
-        run: pip install -q crewai
-      - name: "run experiment, Gemini Flash-Lite, 6 calls, drafts only"
+        run: pip install -q "crewai[google-genai]"
+      - name: "run experiment, Gemini Flash-Lite, about 4 calls, drafts only"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python exp/crew_pair.py
