@@ -1,4 +1,4 @@
-# eval/PROTOCOL.md  (v1, مسودة قبل أي تشغيل)  Draft-quality evaluation protocol, cubicle-lab only
+200|# eval/PROTOCOL.md  (v1, مسودة قبل أي تشغيل)  Draft-quality evaluation protocol, cubicle-lab only
 
 Status: written BEFORE any run. Nothing here is transferred to the main repo. Zero spend. Any change after results are seen = new protocol version (v2) and the old results are kept, not overwritten.
 
@@ -66,3 +66,10 @@ eval/ holds: PROTOCOL.md, elements.py, common.py, make_split.py, split.json, gen
 2. Recorded deviation: the evaluate stage ran twice on 2026-11-30 UTC (18:16 and 23:25), 10 model calls each, 20 evaluator calls in one day against the 10/day cap. The 23:25 run came from the ordered all-workflows dispatch; its output was identical to the 18:16 one, so no new commit was written. Evaluator calls stay capped at 10 per UTC day going forward.
 3. Fix under v2: max_tokens 1500 to 8000; when the full-array parse fails, individually complete objects are salvaged and only unrecovered items are marked parse_failed; a failed API call is now recorded as call_failed with its status, separate from parse_failed. The cap, axes, rubric, thresholds and blindness rules are unchanged.
 4. freeze.py now writes protocol_version "v2". A re-freeze runs before the next evaluate run, and the v2 evaluate runs on a new UTC day inside the cap.
+
+## 12. v3 addendum (2026-12-04, written before the v3 evaluate run)
+1. Evaluator swap, owner decision. The v2 evaluator, models/gemma-4-31b-it, answered no call. The v2 evaluate run (GitHub run 47343887247) made 10 calls and all 10 failed: 30x http_503 and 20x TimeoutError across the retries, so every item came back call_failed and the run produced 0 valid results. The ordered single retry (run 47347940296) failed the same way, 50/50 http_503.
+2. Under v3 the evaluator is pinned to models/gemma-3-27b-it (same Gemma family, free tier on the same key) by owner decision at 16:06 EET on 2026-12-04. eval/freeze.py now carries the pin as a constant instead of choosing the highest-sorted gemma model, so a re-freeze cannot silently change the evaluator.
+3. Everything else is unchanged: seed 20261130, generator models/gemini-3.5-flash-lite at temperature 0.2, the blind file eval/outputs/main_blind.json, the six axes, the rubric, the thresholds, the blindness rules, and the 10-call cap per UTC day. The v3 evaluate run makes at most 10 calls and is not retried if calls fail again.
+4. The v2 freeze.json and the v2 evaluate output stay unchanged in git history. v3 writes a new freeze.json with protocol_version "v3" before the evaluate run.
+5. Stated limitation carried over: the evaluator is a different family from the generator (Gemma vs Gemini Flash-Lite) but both are Google free-tier models on the same key, so a key-wide outage hits both.
