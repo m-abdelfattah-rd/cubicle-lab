@@ -1,13 +1,13 @@
 {
- "frozen_at": "2026-12-04T16:03:27.946453+00:00",
+ "frozen_at": "2026-12-04T16:05:50.061447+00:00",
  "protocol_version": "v3",
  "seed": 20261130,
  "generator_model": "models/gemini-3.5-flash-lite",
  "generator_temperature": 0.2,
- "evaluator_model": "models/gemini-3.5-flash-lite",
- "evaluator_same_family": true,
- "evaluator_pin_requested": "models/gemma-3-27b-it",
- "evaluator_pin_found": false,
+ "evaluator_model": "models/gemma-4-26b-a4b-it",
+ "evaluator_same_family": false,
+ "evaluator_pin_requested": "models/gemma-4-26b-a4b-it",
+ "evaluator_pin_found": true,
  "models_with_generate": [
   "models/antigravity-preview-05-2026",
   "models/antigravity-preview-09-2026",
@@ -128,12 +128,12 @@
   "models/lyria-realtime-exp",
   "models/nano-banana-pro-preview"
  ],
- "evaluator_note": "no model outside the generator family was callable with this key: stated limitation, results from this evaluator are same-family (v3: evaluator pinned to models/gemma-3-27b-it by owner decision 2026-12-04 after the v2 evaluator models/gemma-4-31b-it failed 50/50 calls with http_503/timeout)",
+ "evaluator_note": "evaluator is a different family than the generator (v3: evaluator pinned to models/gemma-4-26b-a4b-it by owner decision 2026-12-04 after the v2 evaluator models/gemma-4-31b-it failed 50/50 calls with http_503/timeout)",
  "radar_sha256": "acc7da4d2574ac9e3199a67eb729812da3e6671672f695e9b836b1b65c084f18",
  "files": {
   "PROTOCOL.md": {
-   "sha256": "7e42a37adf0e06f69850fbc56d767761d12771f457e2ca1be8f17cd16f3a7c15",
-   "last_commit": "1bc0635bbac01acd52c14e2151a3f4c077411c87"
+   "sha256": "a2e35c499eac5c2b49b330095a77f81059fe9ac5f275eb959834cb9b4a00a070",
+   "last_commit": "80ea51ccb8a538390f9c04e5b612b6ddd28d151f"
   },
   "common.py": {
    "sha256": "1ff877172ab002f7f448115ab9b2859b05f8bdf0fe7c2c2c70c17f48401b00b5",
@@ -176,8 +176,8 @@
    "last_commit": "880210c35379a9d5f5783b39bacc3b0e40092ac0"
   },
   "freeze.py": {
-   "sha256": "e4117f6c190a344eaef3260fe293e276db24ffbe6c3c76b25ad371a64978a827",
-   "last_commit": "067d8dc337cab42fe73df9906eee89e3235de1ca"
+   "sha256": "03d9a3d4ff7a31a6510ed609fc3ee05b90d83846892483bf862a1f83539b9a37",
+   "last_commit": "8312a7c07e514fcc7a7d8055271a6a44d836b188"
   }
  },
  "thresholds": {
