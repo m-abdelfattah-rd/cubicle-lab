@@ -3,7 +3,9 @@ import os, sys, json, re, subprocess, datetime
 from common import *
 key = os.environ["GEMINI_API_KEY"]
 gen = flash_lite(key)
-cands = [m["name"] for m in list_models(key) if "generateContent" in m.get("supportedGenerationMethods", [])]
+ml = list_models(key)
+models_all = sorted(m["name"] for m in ml)
+cands = [m["name"] for m in ml if "generateContent" in m.get("supportedGenerationMethods", [])]
 # v3: evaluator pinned by owner decision (2026-12-04 16:06 EET). v2 auto-picked the
 # highest-sorted gemma model (models/gemma-4-31b-it) and every call there failed with
 # http_503/timeout (50/50). A fixed id means a re-freeze cannot silently swap the evaluator.
@@ -17,6 +19,8 @@ def git(f):
     except Exception: return ""
 fz = {"frozen_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "protocol_version": "v3", "seed": 20261130,
       "generator_model": gen, "generator_temperature": 0.2, "evaluator_model": ev, "evaluator_same_family": same,
+      "evaluator_pin_requested": PINNED_EVALUATOR, "evaluator_pin_found": bool(ev == PINNED_EVALUATOR),
+      "models_with_generate": sorted(cands), "models_all": models_all,
       "evaluator_note": ("no model outside the generator family was callable with this key: stated limitation, results from this evaluator are same-family" if same else "evaluator is a different family than the generator") + " (v3: evaluator pinned to models/gemma-3-27b-it by owner decision 2026-12-04 after the v2 evaluator models/gemma-4-31b-it failed 50/50 calls with http_503/timeout)",
       "radar_sha256": sha(os.path.join(ROOT, "..", "public", "radar.json")),
       "files": {f: {"sha256": sha(os.path.join(ROOT, f)), "last_commit": git(f)} for f in files},
