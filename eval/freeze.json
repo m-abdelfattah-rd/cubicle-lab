@@ -1,6 +1,6 @@
 {
- "frozen_at": "2026-11-30T17:52:07.721061+00:00",
- "protocol_version": "v1",
+ "frozen_at": "2026-12-04T13:25:51.273874+00:00",
+ "protocol_version": "v2",
  "seed": 20261130,
  "generator_model": "models/gemini-3.5-flash-lite",
  "generator_temperature": 0.2,
@@ -10,8 +10,8 @@
  "radar_sha256": "acc7da4d2574ac9e3199a67eb729812da3e6671672f695e9b836b1b65c084f18",
  "files": {
   "PROTOCOL.md": {
-   "sha256": "30702b6e3f19203b185d18b34eb5a42efd90d689d4ee23037930209c94d52243",
-   "last_commit": "9df86e664c0a7895c1f80089e6dd75e4c04b2ea7"
+   "sha256": "ab000e690cfbfff0fa6f50f59ca6a8d43e3639d0d085508676f430f48552b954",
+   "last_commit": "e0d4fb7aba06b590f1d972b528d744fcd63c7d10"
   },
   "common.py": {
    "sha256": "1ff877172ab002f7f448115ab9b2859b05f8bdf0fe7c2c2c70c17f48401b00b5",
@@ -50,12 +50,12 @@
    "last_commit": "9df86e664c0a7895c1f80089e6dd75e4c04b2ea7"
   },
   "eval_model.py": {
-   "sha256": "d4cf3af4e1cde9fbb9b0a3b9dba6da6e80ab335d7396c7b599637d2f50e11a38",
-   "last_commit": "9df86e664c0a7895c1f80089e6dd75e4c04b2ea7"
+   "sha256": "8e696aabf5351402e120587ed3bf47f129ead1fcf61bb0d33d276a30e59bc9a3",
+   "last_commit": "880210c35379a9d5f5783b39bacc3b0e40092ac0"
   },
   "freeze.py": {
-   "sha256": "7a5f666852a1a1422bfd74f36fae416702e289cd12e2752dc1e74216094b8b76",
-   "last_commit": "e3eeb469f570d2289774854d53251aa9fe46a6d5"
+   "sha256": "8392070855b00ba7054c3b85ef4543e5981b15f16b35463040f6c82f6391f1c8",
+   "last_commit": "7c9a42370def4a9b941ab95cefb1626ee92440bf"
   }
  },
  "thresholds": {
