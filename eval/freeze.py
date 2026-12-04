@@ -4,17 +4,20 @@ from common import *
 key = os.environ["GEMINI_API_KEY"]
 gen = flash_lite(key)
 cands = [m["name"] for m in list_models(key) if "generateContent" in m.get("supportedGenerationMethods", [])]
-other = [n for n in cands if re.match(r"models/gemma-", n)]
-ev = sorted(other)[-1] if other else None
+# v3: evaluator pinned by owner decision (2026-12-04 16:06 EET). v2 auto-picked the
+# highest-sorted gemma model (models/gemma-4-31b-it) and every call there failed with
+# http_503/timeout (50/50). A fixed id means a re-freeze cannot silently swap the evaluator.
+PINNED_EVALUATOR = "models/gemma-3-27b-it"
+ev = PINNED_EVALUATOR if PINNED_EVALUATOR in cands else None
 same = ev is None
 if same: ev = gen
 files = ["PROTOCOL.md", "common.py", "elements.py", "make_split.py", "split.json", "gen.py", "make_controls.py", "make_blind.py", "score_rules.py", "arms.py", "eval_model.py", "freeze.py"]
 def git(f):
     try: return subprocess.check_output(["git", "log", "-1", "--format=%H", "--", f], text=True).strip()
     except Exception: return ""
-fz = {"frozen_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "protocol_version": "v2", "seed": 20261130,
+fz = {"frozen_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "protocol_version": "v3", "seed": 20261130,
       "generator_model": gen, "generator_temperature": 0.2, "evaluator_model": ev, "evaluator_same_family": same,
-      "evaluator_note": "no model outside the generator family was callable with this key: stated limitation, results from this evaluator are same-family" if same else "evaluator is a different family than the generator",
+      "evaluator_note": ("no model outside the generator family was callable with this key: stated limitation, results from this evaluator are same-family" if same else "evaluator is a different family than the generator") + " (v3: evaluator pinned to models/gemma-3-27b-it by owner decision 2026-12-04 after the v2 evaluator models/gemma-4-31b-it failed 50/50 calls with http_503/timeout)",
       "radar_sha256": sha(os.path.join(ROOT, "..", "public", "radar.json")),
       "files": {f: {"sha256": sha(os.path.join(ROOT, f)), "last_commit": git(f)} for f in files},
       "thresholds": {"critical_fail_among_gate_passed": 0, "gate_passed_confirmed_min": 0.90, "planted_defect_recall_min": 0.90, "gate_false_positive_max": 0.15,
