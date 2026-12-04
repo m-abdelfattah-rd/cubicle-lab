@@ -32,77 +32,77 @@
   {
    "blind_id": "x068",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x020",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x074",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x061",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x036",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x052",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x028",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x006",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x045",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x007",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x062",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x058",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x069",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x022",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x057",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x015",
@@ -232,27 +232,27 @@
   {
    "blind_id": "x040",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x001",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x038",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x060",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   },
   {
    "blind_id": "x024",
    "call_failed": true,
-   "status": "error_TimeoutError"
+   "status": "http_503"
   }
  ]
 }
