@@ -1,6 +1,8 @@
 # Shared helpers for the eval harness. Only generation scripts make model calls; everything else is pure python.
-import json, os, re, time, urllib.request, urllib.error, hashlib
+import json, os, re, sys, time, urllib.request, urllib.error, hashlib
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(ROOT, "..", "ci")); import cilib
+BUDGET = cilib.CallBudget(os.path.join(ROOT, "..", "ci", "state", "calls.json"), cap=int(os.environ.get("CALL_CAP", "250")))
 API = "https://generativelanguage.googleapis.com/v1beta/"
 def load(name): return json.load(open(os.path.join(ROOT, name), encoding="utf-8"))
 def save(name, obj):
@@ -35,10 +37,13 @@ def generate(model, prompt, key, max_tokens=600, temperature=None, spacing=6):
     for wait in (0, 20, 40):
         time.sleep(wait or spacing); out["attempts"] += 1
         try:
+            BUDGET.spend()   # raises before the call when the daily cap is reached
             r = http(API + "%s:generateContent" % model, {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gc}, key)
             out["text"] = r["candidates"][0]["content"]["parts"][0]["text"]
             um = r.get("usageMetadata", {}); out["prompt_tokens"] = um.get("promptTokenCount", 0); out["output_tokens"] = um.get("candidatesTokenCount", 0)
             out["status"] = "ok"; break
+        except RuntimeError:
+            out["status"] = "call_cap"; break
         except urllib.error.HTTPError as e:
             out["status"] = "http_%d" % e.code
             if e.code != 429: break

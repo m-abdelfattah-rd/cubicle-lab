@@ -1,5 +1,5 @@
 # Reviewer comparison on the SAME inputs: LangGraph (gate-checker loop, max 2 fixes) vs CrewAI (single reviewer agent).
-# Inputs: lab drafts that fail the v6.26 gates (up to 10). Gemini Flash-Lite only, 6s spacing, drafts only.
+# Inputs: lab drafts that fail the constitution: public/version.json gates (up to 10). Gemini Flash-Lite only, 6s spacing, drafts only.
 import json, os, re, sys, time, datetime, urllib.request
 sys.path.insert(0, "exp")
 import gates
